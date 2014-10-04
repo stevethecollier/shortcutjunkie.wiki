@@ -3,3 +3,7 @@
 http://thecodebarbarian.wordpress.com/2013/07/22/introduction-to-the-mean-stack-part-one-setting-up-your-tools/
 ### Part 2 
 http://thecodebarbarian.wordpress.com/2013/07/29/introduction-to-the-mean-stack-part-two-building-and-testing-a-to-do-list/
+
+## REST
+### Teach a dog to REST
+https://blog.apigee.com/detail/restful_api_design 
