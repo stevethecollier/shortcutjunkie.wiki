@@ -7,3 +7,7 @@ http://thecodebarbarian.wordpress.com/2013/07/29/introduction-to-the-mean-stack-
 ## REST
 ### Teach a dog to REST
 https://blog.apigee.com/detail/restful_api_design 
+
+##Javascript
+### Human Javascript
+http://read.humanjavascript.com/
