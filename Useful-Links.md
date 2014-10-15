@@ -11,5 +11,5 @@ https://blog.apigee.com/detail/restful_api_design
 ##Javascript
 ##### Human Javascript
 http://read.humanjavascript.com/
-##### Free Javascript books
-http://jsbooks.revolunet.com/ _(I think the authors made these free)_
+##### Javascript books
+http://jsbooks.revolunet.com/ _(Some of these are free!)_
