@@ -7,3 +7,4 @@
 ##### Possible re-architechture-ing 
 * Hapi.js - Some people like it better than Express
 * React.js - Apparently it can render on the server, which would be bomb for our SEO
+* Swig - Jade is cool, but it is pretty impractical, especially since you can't really plug it in to ui-router. Swig is basically still html, with some stuff to make it more useful.
